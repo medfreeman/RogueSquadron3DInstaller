@@ -41,6 +41,7 @@ Since it needs a few compatibility fixes and additions, i feel it is simpler to 
 - Installs DirectX 9.0c
 - Installs [nGlide](https://www.zeus-software.com/downloads/nglide) 2.10 glide wrapper, allowing to play the game in 3dfx mode, up to 7860x4320 (although i have tested only up to 2880x1800). Automatically sets the renderer to glide.
 - Patches the game to fix the Direct3D mission crash bug. The game is known to crash at the end of missions in D3D mode (albeit of limited use since the game doesn't work with a lot of cards in D3D mode)
+- Patches the game to fix the camera bug, where the camera falls behind until the player's craft vanishes into the distance (fix found by [horkrux](https://github.com/horkrux/wingman))
 - Detects Wine (to disable directx installation and unsupported file copying method, force path)
 - Asks to run graphic settings at the end of setup
 - '/nocdprompt' command line switch to avoid asking two times for the cdrom when already asked before (i.e in [PlayOnLinux](https://www.playonlinux.com/) or [Lutris](https://lutris.net/))
@@ -51,7 +52,7 @@ Since it needs a few compatibility fixes and additions, i feel it is simpler to 
   * `BUNDLE.002` is not on the 1.0 cd, but update 1.2 adds it (as `Bundle.002`), identical to the one on the 1.3 cd. It contains 10 menu screen layouts used by the updated executable: title, login, and general, video, audio, mouse, joystick and keyboard (3 pages) settings
 - Test with non-english versions
 - ~~Wait for the next nGlide update. The game runs perfect with latest version (1.03), but has a [mission crash bug of its own](https://www.zeus-software.com/forum/viewtopic.php?f=10&t=729), so you need to relaunch the game after each mission. Penultimate (1.02) has no bug, but the game feels laggy in every resolution. For now i'll provide two versions of the installer, one for each nGlide version. Up for you to choose. Thanks to them for their amazing work !~~
-- Integrate [Wingman](https://github.com/horkrux/wingman) to fix a list of known bugs such as the camera bug!
+- Integrate [Wingman](https://github.com/horkrux/wingman) to fix the other known high framerate bugs (probe droids, fighter sway, smoke)
 - Support Steam and Gog versions of the game
 - Optionally integrate [SweetFX](https://forums.guru3d.com/showthread.php?t=381912), to allow for shiny new (or rusty) graphics for those who want it ! It is known to work with nGlide.
 - Who knows? [Reverse engineering Rogue Squadron 3D](https://satd.sk/web/rs/)

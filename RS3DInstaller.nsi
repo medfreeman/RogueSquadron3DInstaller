@@ -271,6 +271,26 @@ Section $(HEAD_SectionMissionCrashFix) SectionMissionCrashFix
   ;17B88Eh 115 (73h) to 144 (90h)
   ;17B88Fh 0 (00h) to 144 (90h)
 SectionEnd
+
+;Fix found by horkrux - https://github.com/horkrux/wingman
+Section $(HEAD_SectionCameraFix) SectionCameraFix
+  ;Offset 5D79Ch (address 45E39Ch) : the conditional jump (jnz +E6h) becomes
+  ;an unconditional one (jmp +E7h, nop), with the same target
+  FileOpen $0 "$INSTDIR\Rogue Squadron.EXE" "a"
+  FileSeek $0 382876
+  nsisFile::FileReadBytes $0 6
+  Pop $1
+  ${If} $1 == "0F85E6000000"
+    FileSeek $0 382876
+    nsisFile::FileWriteBytes $0 "E9E700000090"
+    DetailPrint $(CAMFIX_APPLIED)
+  ${ElseIf} $1 == "E9E700000090"
+    DetailPrint $(CAMFIX_ALREADY_APPLIED)
+  ${Else}
+    DetailPrint $(CAMFIX_ERROR)
+  ${Endif}
+  FileClose $0
+SectionEnd
   
 ;--------------------------------
 ;Uninstaller Section
