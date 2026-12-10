@@ -1,0 +1,4 @@
+* text=auto
+*.nsi text eol=crlf
+*.nsh text eol=crlf
+assets/license/LICENSE.TXT text eol=crlf
