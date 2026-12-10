@@ -47,7 +47,8 @@ Since it needs a few compatibility fixes and additions, i feel it is simpler to 
 
 ## Plans / Issues
 
-- Make an 1.3 update. It was only distributed in newer rogue squadron cds, never been packaged separatly. It was made to support more graphics cards and fix a few bugs. The game executable (`Rogue Squadron.EXE`) does NOT differ: it is byte-identical on the 1.3 cd and on a 1.0 install with update 1.2. Among the files copied by this installer, the 1.3 cd only has a different launcher (`ROGUE.EXE`) and readme, and an extra `BUNDLE.002`
+- Make an 1.3 update. It was only distributed in newer rogue squadron cds, never been packaged separatly. It was made to support more graphics cards and fix a few bugs. The game executable (`Rogue Squadron.EXE`) does NOT differ: it is byte-identical on the 1.3 cd and on a 1.0 install with update 1.2. Compared to a 1.0 install with update 1.2, the installed files of the 1.3 cd only differ by the launcher (`ROGUE.EXE`) and the readme
+  * `BUNDLE.002` is not on the 1.0 cd, but update 1.2 adds it (as `Bundle.002`), identical to the one on the 1.3 cd. It contains 10 menu screen layouts used by the updated executable: title, login, and general, video, audio, mouse, joystick and keyboard (3 pages) settings
 - Test with non-english versions
 - ~~Wait for the next nGlide update. The game runs perfect with latest version (1.03), but has a [mission crash bug of its own](https://www.zeus-software.com/forum/viewtopic.php?f=10&t=729), so you need to relaunch the game after each mission. Penultimate (1.02) has no bug, but the game feels laggy in every resolution. For now i'll provide two versions of the installer, one for each nGlide version. Up for you to choose. Thanks to them for their amazing work !~~
 - Integrate [Wingman](https://github.com/horkrux/wingman) to fix a list of known bugs such as the camera bug!
