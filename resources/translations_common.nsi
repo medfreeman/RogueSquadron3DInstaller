@@ -5,11 +5,13 @@
   LangString HEAD_SectionUpdate 			${LANG_English} "Update 1.2"
   LangString HEAD_SectionDirectX			${LANG_English} "DirectX 9.0c"
   LangString HEAD_SectionMissionCrashFix	${LANG_English} "Direct3D fix"
+  LangString HEAD_SectionCameraFix		${LANG_English} "Camera bug fix"
   LangString HEAD_Section3DFXReg			${LANG_English} "3dfx registry settings"
   LangString DESC_SectionGameInstall		${LANG_English} "${APP_NAME} installation"
   LangString DESC_SectionUpdate 			${LANG_English} "Updates the game to version 1.2. Fixes display issues with newer graphics cards, adds naboo starfighter"
   LangString DESC_SectionDirectX			${LANG_English} "Installs DirectX 9.0c. Needed to play the game"
   LangString DESC_SectionMissionCrashFix	${LANG_English} "Patches the game executable so it stops crashing at the end of missions (Direct3D)"
+  LangString DESC_SectionCameraFix		${LANG_English} "Patches the game executable so the camera stops falling behind the player's craft"
   LangString DESC_Section3DFXReg			${LANG_English} "Installs Rogue Squadron 3DFX registry keys"
   LangString UPDATE_INSTALL					${LANG_English} "Installing ${APP_NAME} update 1.2"
   LangString UPDATE_ERROR					${LANG_English} "There was an error installing ${APP_NAME} update 1.2"
@@ -19,6 +21,9 @@
   LangString MCRASH_SEARCH					${LANG_English} "Searching for offending bytes in ${APP_NAME} executable!"
   LangString MCRASH_ERROR					${LANG_English} "Wrong ${APP_NAME} executable, can't apply mission crash fix!"
   LangString MCRASH_APPLIED					${LANG_English} "Mission crash fix applied successfully!"
+  LangString CAMFIX_APPLIED					${LANG_English} "Camera bug fix applied successfully!"
+  LangString CAMFIX_ALREADY_APPLIED			${LANG_English} "Camera bug fix already applied."
+  LangString CAMFIX_ERROR					${LANG_English} "Wrong ${APP_NAME} executable, can't apply camera bug fix!"
   LangString FINISH_RUN_NGLIDE				${LANG_English} "Launch graphic settings configuration"
   LangString FINISH_RUN_NGLIDE_LATER		${LANG_English} "You can run graphic settings later by clicking on Start Menu -> nGlide -> Configurator"
   LangString FINISH_ADD_SHORTCUT			${LANG_English} "Create Desktop Shortcut"
@@ -32,11 +37,13 @@
   LangString HEAD_SectionUpdate 			${LANG_French} "Mise à jour 1.2"
   LangString HEAD_SectionDirectX			${LANG_French} "DirectX 9.0c"
   LangString HEAD_SectionMissionCrashFix	${LANG_French} "Correctif Direct3D"
+  LangString HEAD_SectionCameraFix		${LANG_French} "Correctif de la caméra"
   LangString HEAD_Section3DFXReg			${LANG_French} "Clés de registre 3dfx"
   LangString DESC_SectionGameInstall		${LANG_French} "Installation de ${APP_NAME}"
   LangString DESC_SectionUpdate 			${LANG_French} "Mise à jour du jeu vers la version 1.2. Corrige des problèmes d'affichage avec les cartes graphiques récentes, ajoute le vaisseau naboo"
   LangString DESC_SectionDirectX			${LANG_French} "Installation de DirectX 9.0c. Nécessaire pour jouer"
   LangString DESC_SectionMissionCrashFix	${LANG_French} "Patche l'exécutable du jeu afin qu'il arrête de crasher en fin de mission (Direct3D)"
+  LangString DESC_SectionCameraFix		${LANG_French} "Patche l'exécutable du jeu afin que la caméra arrête de se laisser distancer par le vaisseau du joueur"
   LangString DESC_Section3DFXReg			${LANG_French} "Installation des clés de registre 3dfx de Rogue Squadron"
   LangString UPDATE_INSTALL					${LANG_French} "Installation de la mise à jour 1.2 de ${APP_NAME}"
   LangString UPDATE_ERROR					${LANG_French} "Erreur dans l'installation de la mise à jour 1.2 de ${APP_NAME}"
@@ -46,6 +53,9 @@
   LangString MCRASH_SEARCH					${LANG_French} "Recherche des octets incriminés dans  l'exécutable de ${APP_NAME} !"
   LangString MCRASH_ERROR					${LANG_French} "Exécutable de ${APP_NAME} incorrect, ne peux pas appliquer le fix de crash de fin de mission !"
   LangString MCRASH_APPLIED					${LANG_French} "Fix de crash de fin de mission correctement appliqué !"
+  LangString CAMFIX_APPLIED					${LANG_French} "Correctif de la caméra appliqué !"
+  LangString CAMFIX_ALREADY_APPLIED			${LANG_French} "Correctif de la caméra déjà appliqué."
+  LangString CAMFIX_ERROR					${LANG_French} "Exécutable de ${APP_NAME} incorrect, impossible d'appliquer le correctif de la caméra !"
   LangString FINISH_RUN_NGLIDE				${LANG_French} "Configuration des graphismes"
   LangString FINISH_RUN_NGLIDE_LATER		${LANG_French} "Vous pouvez régler les graphismes plus tard en cliquant sur Menu Démarrer -> nGlide -> Configurator"
   LangString FINISH_ADD_SHORTCUT			${LANG_French} "Ajouter un raccourci sur le bureau"
@@ -59,4 +69,5 @@
     !insertmacro MUI_DESCRIPTION_TEXT ${SectionNGlide} $(DESC_SectionNGlide)
     !insertmacro MUI_DESCRIPTION_TEXT ${Section3DFXReg} $(DESC_Section3DFXReg)
     !insertmacro MUI_DESCRIPTION_TEXT ${SectionMissionCrashFix} $(DESC_SectionMissionCrashFix)
+    !insertmacro MUI_DESCRIPTION_TEXT ${SectionCameraFix} $(DESC_SectionCameraFix)
   !insertmacro MUI_FUNCTION_DESCRIPTION_END
