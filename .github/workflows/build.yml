@@ -4,7 +4,6 @@ on:
     tags:
       - '\d+\.\d+\.\d+' # Triggers on tags like 1.0.0
   pull_request:
-    branches: all
 
 jobs:
   build:
@@ -57,7 +56,8 @@ jobs:
           Copy-Item -Path "$env:RUNNER_TEMP\Advunlog\Include\AdvUninstLog.nsh" -Destination "${{ steps.nsis.outputs.instdir }}\Include" -Force
 
       - name: Build installer
-        run: makensis /DAPP_VERSION=${{ github.ref_name }} RS3DInstaller.nsi
+        # The ref name of a pull request (`16/merge`) can't be used in a file name
+        run: makensis /DAPP_VERSION=${{ github.event_name == 'pull_request' && 'pr' || github.ref_name }} RS3DInstaller.nsi
       
       - name: Upload artifact
         if: github.ref_type == 'tag'
